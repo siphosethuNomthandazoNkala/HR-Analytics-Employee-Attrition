@@ -5,7 +5,7 @@ This project analyses employee data for Buntu People Services to identify workfo
 
 The objective is to transform raw HR data into meaningful insights that can support better employee retention and HR decision-making.
 
-**Note:** Dataset containing 1,500 employee records.
+**Note: ** Dataset containing 1,500 employee records.
 
 ## Business Problem
 Employee turnover can affect organisational stability, productivity and recruitment costs.
@@ -26,6 +26,7 @@ The HR department needs to understand:
 ## Key Performance Indicators
 
 | KPI | Result |
+|---|---:|
 | Total Employees | 1,500 |
 | Employees Who Left | 220 |
 | Employees Who Stayed | 1,280 |
@@ -61,7 +62,7 @@ The Excel dashboard presents:
 
 ## Project Files
 
-- `HR_Analytics_Employee_Attrition.xlsx`- Excel analysis and dashboard workbook.
+- `HR_Analytics_Employee_Attrition.xlsx` - Excel analysis and dashboard workbook.
 - `HR_Employee_Data.csv` - Simulated employee dataset.
 - `dashboard.png` – Dashboard screenshot.
 
